@@ -42,7 +42,7 @@ Places students in college departments by grade, preferences and admission quota
 ### More projects
 
 - **Health centre archive:** documents with role-based access, PDF and Excel export, backups and an audit trail. *Python, Tkinter, SQLite*
-- **Smart firewall dashboard:** an Arabic web interface for firewall activity and for blocking IPs, ports and protocols. *Linux, PHP*
+- **[Smart firewall dashboard](https://github.com/aliabbas19/project-firewall):** an Arabic web interface for firewall activity and for blocking IPs, ports and protocols. *Linux, PHP*
 - **Educational video platform:** a full-stack platform for a freelance client, with a JWT-secured REST API. *PHP, Node.js*
 - **Campaign management system:** runs campaigns and filters them on a map. *PHP, Node.js, MySQL, MongoDB*
 
